@@ -18,12 +18,11 @@ max_value=30, value=5)
 # List of broader keywords
 keywords = [
 "Affair Relationship Stories", "Reddit Update", "Reddit Creepy story", "Reddit Scary story",
-"Reddit Horror", "AITA Update", "Open Marriage", "Open Relationship",
+"Reddit Horror", "AITA Update", "2025 Horror Stories", "Open Relationship",
 "True Horror Stories",
-"Real Life horror story", "True horror Reddit", "AskReddit Surviving Infidelity", "GurlCan
-Reddit",
+"Real Life horror story", "True horror Reddit", "AskReddit Surviving Infidelity", "GurlCanReddit",
 "Horror Story Real Life ", "Paranormal Story Real", "True paranormal 
-Story",
+"Scary Story",
 "Reddit haunted Story", "R/Surviving Infidelity", "Surviving Infidelity",
 "Reddit Creepy", "True real life horror story", "Reddit Haunting", "Viral horror story 2025",
 "2025 Real Horror story"
